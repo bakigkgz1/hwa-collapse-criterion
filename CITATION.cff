@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Predicting Trivial-Solution Collapse in Hardware-Aware Training of Analog In-Memory Neural Networks with a Noisy Forward Pass"
+authors:
+  - family-names: Gökgöz
+    given-names: Baki
+    orcid: https://orcid.org/0000-0001-8166-6282
+version: v1.0
+date-released: 2026-11-27
+repository-code: https://github.com/bakigkgz1/hwa-collapse-criterion
+license: MIT

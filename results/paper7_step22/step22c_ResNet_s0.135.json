@@ -1,0 +1,80 @@
+{
+  "name": "ResNet_s0.135",
+  "net": "resnet",
+  "sigma_w": 0.135,
+  "R_expected": 1.0,
+  "A": 95.05,
+  "B": 81.78,
+  "C_dig": 90.38,
+  "C": 86.38,
+  "rho_A": null,
+  "rho_Cdig": null,
+  "rho_C": null,
+  "floor": null,
+  "curve": [
+    {
+      "step": 1,
+      "C_dig": 95.05,
+      "rho": null,
+      "loss": 1.4234161376953125
+    },
+    {
+      "step": 50,
+      "C_dig": 90.74,
+      "rho": null,
+      "loss": 1.168933391571045
+    },
+    {
+      "step": 100,
+      "C_dig": 91.58,
+      "rho": null,
+      "loss": 1.4921278953552246
+    },
+    {
+      "step": 150,
+      "C_dig": 90.7,
+      "rho": null,
+      "loss": 1.6408246755599976
+    },
+    {
+      "step": 200,
+      "C_dig": 89.98,
+      "rho": null,
+      "loss": 1.1629085540771484
+    },
+    {
+      "step": 250,
+      "C_dig": 91.06,
+      "rho": null,
+      "loss": 0.915360689163208
+    },
+    {
+      "step": 300,
+      "C_dig": 89.41,
+      "rho": null,
+      "loss": 0.620080292224884
+    },
+    {
+      "step": 350,
+      "C_dig": 90.13,
+      "rho": null,
+      "loss": 1.1157734394073486
+    },
+    {
+      "step": 400,
+      "C_dig": 90.38,
+      "rho": null,
+      "loss": 0.8172382116317749
+    }
+  ],
+  "seconds": 73.4,
+  "recipe": {
+    "steps": 400,
+    "bs": 8,
+    "lr": 0.0001,
+    "seed": 1234,
+    "crop": 64,
+    "modifier": "ADD_NORMAL rel_to_actual_wmax",
+    "noise_model": "PCMLike g_max=25"
+  }
+}

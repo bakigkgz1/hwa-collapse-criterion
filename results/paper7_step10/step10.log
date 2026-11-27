@@ -1,0 +1,197 @@
+KAIR_A A 30.445 rms_f/σ 0.949 oneshot 5.690±0.500 drop +24.755 wmax 1.4473
+scratch8_A A 29.255 rms_f/σ 0.896 oneshot 23.253±0.260 drop +6.001 wmax 0.4222
+scratch8_Cdig Cdig 27.996 vs_noisy 21.119 rms_f/σ 0.915 vs_floor +7.824
+scratch9_A A 29.913 rms_f/σ 0.948 oneshot 19.112±2.222 drop +10.801 wmax 0.4972
+scratch9_Cdig Cdig 26.451 vs_noisy 21.094 rms_f/σ 0.915 vs_floor +6.279
+shallow_A A 29.062 rms_f/σ 0.902 oneshot 21.643±0.854 drop +7.419 wmax 0.4279
+shallow_Cdig Cdig 27.425 vs_noisy 20.173 rms_f/σ 1.020 vs_floor +7.253
+---- layerwise KAIR_A vs scratch8_A (seed 0, one layer) ----
+  LAYER model.0.weight PSNR 27.300 drop +3.145
+  LAYER model.2.weight PSNR 26.003 drop +4.442
+  LAYER model.4.weight PSNR 25.867 drop +4.578
+  LAYER model.6.weight PSNR 26.725 drop +3.720
+  LAYER model.8.weight PSNR 25.392 drop +5.053
+  LAYER model.10.weight PSNR 24.558 drop +5.887
+  LAYER model.12.weight PSNR 26.425 drop +4.020
+  LAYER model.14.weight PSNR 28.094 drop +2.351
+  LAYER model.16.weight PSNR 25.856 drop +4.589
+  LAYER model.18.weight PSNR 25.637 drop +4.808
+  LAYER model.20.weight PSNR 26.204 drop +4.241
+  LAYER model.22.weight PSNR 28.693 drop +1.752
+  LAYER model.24.weight PSNR 26.384 drop +4.061
+  LAYER model.26.weight PSNR 28.098 drop +2.347
+  LAYER model.28.weight PSNR 27.482 drop +2.963
+  LAYER model.30.weight PSNR 27.629 drop +2.816
+  LAYER model.32.weight PSNR 29.014 drop +1.431
+  LAYER model.0.weight PSNR 27.932 drop +1.323
+  LAYER model.2.weight PSNR 28.537 drop +0.717
+  LAYER model.4.weight PSNR 29.082 drop +0.173
+  LAYER model.6.weight PSNR 28.818 drop +0.436
+  LAYER model.8.weight PSNR 28.896 drop +0.359
+  LAYER model.10.weight PSNR 29.026 drop +0.228
+  LAYER model.12.weight PSNR 29.083 drop +0.172
+  LAYER model.14.weight PSNR 29.206 drop +0.048
+  LAYER model.16.weight PSNR 29.210 drop +0.045
+  LAYER model.18.weight PSNR 28.859 drop +0.396
+  LAYER model.20.weight PSNR 29.037 drop +0.217
+  LAYER model.22.weight PSNR 29.039 drop +0.215
+  LAYER model.24.weight PSNR 29.131 drop +0.124
+  LAYER model.26.weight PSNR 29.114 drop +0.141
+  LAYER model.28.weight PSNR 27.689 drop +1.566
+  LAYER model.30.weight PSNR 28.833 drop +0.421
+  LAYER model.32.weight PSNR 25.429 drop +3.825
+CIFAR_A 94.531 oneshot 66.797±4.146 drop +27.734 pp
+STEP10_JSON {
+  "noise_floor": 20.172003435238352,
+  "sigma_f": 0.09803921568627451,
+  "locked": {
+    "KAIR_Cdig": 20.345,
+    "KAIR_A": 30.445,
+    "CIFAR_A": 94.531
+  },
+  "denoise": {
+    "KAIR_A": {
+      "psnr_gt": 30.444985961096545,
+      "psnr_noisy": 20.811897071866895,
+      "rms_f": 0.09304615234335263,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 0.9490707539021969,
+      "vs_floor": 10.272982525858193,
+      "n_conv": 17,
+      "wmax": 1.4472781419754028,
+      "wrms": 0.05873784050345421,
+      "wmean_abs": 0.036852650344371796,
+      "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/weights/dncnn_25.pth",
+      "oneshot_mean": 5.689835976094213,
+      "oneshot_std": 0.5001218446076084,
+      "oneshot_drop": 24.755149985002333,
+      "oneshot_vals": [
+        5.345302521527614,
+        5.327167835198329,
+        6.3970375715566945
+      ]
+    },
+    "scratch8_A": {
+      "psnr_gt": 29.254554795396896,
+      "psnr_noisy": 21.313370658867978,
+      "rms_f": 0.08788645702103774,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 0.896441861614585,
+      "vs_floor": 9.082551360158543,
+      "n_conv": 17,
+      "wmax": 0.4221952557563782,
+      "wrms": 0.02789730206131935,
+      "wmean_abs": 0.022898882627487183,
+      "path": "/content/paper7_step8/d17/A.pth",
+      "oneshot_mean": 23.253196415107066,
+      "oneshot_std": 0.2599158035027271,
+      "oneshot_drop": 6.00135838028983,
+      "oneshot_vals": [
+        23.619566267830816,
+        23.044239689679447,
+        23.09578328781093
+      ]
+    },
+    "scratch8_Cdig": {
+      "psnr_gt": 27.99612085295078,
+      "psnr_noisy": 21.119149962623016,
+      "rms_f": 0.08966030677159627,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 0.9145351290702819,
+      "vs_floor": 7.824117417712429,
+      "n_conv": 17,
+      "wmax": 0.43402543663978577,
+      "wrms": 0.028195736929774284,
+      "wmean_abs": 0.02306772582232952,
+      "path": "/content/paper7_step8/d17/Cdig.pth"
+    },
+    "scratch9_A": {
+      "psnr_gt": 29.912686183842936,
+      "psnr_noisy": 20.82655638241582,
+      "rms_f": 0.09291756898164749,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 0.9477592036128044,
+      "vs_floor": 9.740682748604584,
+      "n_conv": 17,
+      "wmax": 0.49718624353408813,
+      "wrms": 0.0320562869310379,
+      "wmean_abs": 0.025155719369649887,
+      "path": "/content/paper7_step9/A.pth",
+      "oneshot_mean": 19.111529893185352,
+      "oneshot_std": 2.2219927590719415,
+      "oneshot_drop": 10.801156290657584,
+      "oneshot_vals": [
+        21.617808465071878,
+        19.49997628034266,
+        16.216804934141525
+      ]
+    },
+    "scratch9_Cdig": {
+      "psnr_gt": 26.45120938321973,
+      "psnr_noisy": 21.093850521545892,
+      "rms_f": 0.08966156095266342,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 0.9145479217171669,
+      "vs_floor": 6.279205947981378,
+      "n_conv": 17,
+      "wmax": 0.5027312636375427,
+      "wrms": 0.03220553696155548,
+      "wmean_abs": 0.0252674613147974,
+      "path": "/content/paper7_step9/Cdig.pth"
+    },
+    "shallow_A": {
+      "psnr_gt": 29.062007558988793,
+      "psnr_noisy": 21.258158797283915,
+      "rms_f": 0.08840023477872212,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 0.9016823947429656,
+      "vs_floor": 8.89000412375044,
+      "n_conv": 5,
+      "wmax": 0.4279351532459259,
+      "wrms": 0.03181285038590431,
+      "wmean_abs": 0.02432914450764656,
+      "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step7/shallow_A.pth",
+      "oneshot_mean": 21.643401444887342,
+      "oneshot_std": 0.8537051116133956,
+      "oneshot_drop": 7.4186061141014505,
+      "oneshot_vals": [
+        22.505746296543716,
+        20.480457439938615,
+        21.9440005981797
+      ]
+    },
+    "shallow_Cdig": {
+      "psnr_gt": 27.42480512133712,
+      "psnr_noisy": 20.172834281427267,
+      "rms_f": 0.09995626471936703,
+      "rms_obs": 0.09794700110941217,
+      "rms_f_over_sigma": 1.0195539001375438,
+      "vs_floor": 7.252801686098767,
+      "n_conv": 5,
+      "wmax": 0.44842395186424255,
+      "wrms": 0.032240770757198334,
+      "wmean_abs": 0.024604903534054756,
+      "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step7/shallow_Cdig.pth"
+    }
+  },
+  "cifar": {
+    "A": 94.53125,
+    "oneshot_mean": 66.796875,
+    "oneshot_std": 4.146271700023609,
+    "oneshot_drop": 27.734375,
+    "vals": [
+      71.875,
+      66.796875,
+      61.71875
+    ]
+  }
+}
+ONESHOT_TABLE
+tag                   A/C  oneshot    drop  rms_f/σ
+KAIR_A             30.445    5.690 +24.755    0.949
+scratch8_A         29.255   23.253  +6.001    0.896
+scratch8_Cdig      27.996      n/a     n/a    0.915
+scratch9_A         29.913   19.112 +10.801    0.948
+scratch9_Cdig      26.451      n/a     n/a    0.915
+shallow_A          29.062   21.643  +7.419    0.902
+shallow_Cdig       27.425      n/a     n/a    1.020

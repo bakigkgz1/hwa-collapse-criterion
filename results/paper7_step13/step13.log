@@ -1,0 +1,19 @@
+ckpt /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/resnet18_cifar10_seed5678.pth bytes 44771083 PHASE start
+CIFAR_A n256 94.531 n10000 95.050
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+CIFAR_B n256 75.781 n10000 80.300
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+cifar hwa 1/400 loss 1.6479
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+cifar hwa 100/400 loss 0.5457
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+cifar hwa 200/400 loss 0.4213
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+cifar hwa 300/400 loss 0.6795
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+cifar hwa 400/400 loss 0.3672
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13
+cifar_hwa_s 36.7
+CIFAR_C_DIG n256 92.969 n10000 89.900
+CIFAR_C n256 87.500 n10000 86.780
+CIFAR_C_minus_B n10000 +6.480

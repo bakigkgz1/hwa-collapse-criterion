@@ -1,0 +1,41 @@
+PHASE start NOISE_FLOOR 20.172
+---- HWA KAIR ----
+KAIR hwa 1/400 Cdig 29.657 rms_f/σ 0.926
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 50/400 Cdig 20.901 rms_f/σ 0.090
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 100/400 Cdig 20.401 rms_f/σ 0.027
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 150/400 Cdig 20.352 rms_f/σ 0.019
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 200/400 Cdig 20.349 rms_f/σ 0.017
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 250/400 Cdig 20.347 rms_f/σ 0.015
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 300/400 Cdig 20.346 rms_f/σ 0.015
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 350/400 Cdig 20.345 rms_f/σ 0.015
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa 400/400 Cdig 20.345 rms_f/σ 0.014
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+KAIR hwa_s 137.8
+---- HWA scratch8 ----
+scratch8 hwa 1/400 Cdig 27.675 rms_f/σ 0.775
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 50/400 Cdig 27.543 rms_f/σ 0.930
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 100/400 Cdig 27.657 rms_f/σ 0.907
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 150/400 Cdig 27.598 rms_f/σ 0.986
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 200/400 Cdig 27.735 rms_f/σ 0.906
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 250/400 Cdig 27.873 rms_f/σ 0.938
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 300/400 Cdig 27.830 rms_f/σ 0.979
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 350/400 Cdig 27.944 rms_f/σ 0.942
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa 400/400 Cdig 27.996 rms_f/σ 0.915
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12
+scratch8 hwa_s 142.3

@@ -1,0 +1,50 @@
+PHASE start DRIVE /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9 NOISE_FLOOR 20.172
+INIT_A 29.255 from /content/paper7_step8/d17/A.pth
+digital +1/30000 loss 0.0012
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +2000/30000 loss 0.0015 A 29.478
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +4000/30000 loss 0.0019 A 29.495
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +6000/30000 loss 0.0016 A 29.558
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +8000/30000 loss 0.0012 A 29.574
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +10000/30000 loss 0.0014 A 29.629
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +12000/30000 loss 0.0011 A 29.754
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +14000/30000 loss 0.0017 A 29.774
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +16000/30000 loss 0.0017 A 29.762
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +18000/30000 loss 0.0018 A 29.781
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +20000/30000 loss 0.0019 A 29.791
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +22000/30000 loss 0.0011 A 29.862
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +24000/30000 loss 0.0016 A 29.853
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +26000/30000 loss 0.0013 A 29.893
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +28000/30000 loss 0.0011 A 29.842
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital +30000/30000 loss 0.0014 A 29.913
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+digital_s 1229.4
+MATCH_A 29.913 hit=False gap_vs_KAIR -0.532
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+hwa 1/400 loss 0.0259 Cdig 29.463
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+hwa 100/400 loss 0.0067 Cdig 24.545
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+hwa 200/400 loss 0.0051 Cdig 25.699
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+hwa 300/400 loss 0.0043 Cdig 26.288
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+hwa 400/400 loss 0.0046 Cdig 26.451
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9
+hwa_s 140.9
+MATCH_Cdig 26.451 drop +3.461 vs_floor +6.279
+KAIR_Cdig 20.345  scratch8_Cdig 27.996

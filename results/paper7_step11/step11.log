@@ -1,0 +1,108 @@
+N_TRAIN_IMG 300 TARGET 30.4 NOISE_FLOOR 20.172
+PHASE start
+INIT_A 29.913 rms_f/σ 0.948 from /content/paper7_step9/A.pth
+digital +1/40000 lr 0.001 loss 0.0015
+digital +1000/40000 lr 0.001 loss 0.0018 A 29.194 rms_f/σ 0.897
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +2000/40000 lr 0.001 loss 0.0021 A 29.297 rms_f/σ 0.890
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +3000/40000 lr 0.001 loss 0.0011 A 29.356 rms_f/σ 0.882
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +4000/40000 lr 0.001 loss 0.0018 A 29.404 rms_f/σ 0.875
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +5000/40000 lr 0.001 loss 0.0012 A 29.633 rms_f/σ 0.974
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +6000/40000 lr 0.001 loss 0.0013 A 29.698 rms_f/σ 0.925
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +7000/40000 lr 0.001 loss 0.0016 A 29.731 rms_f/σ 0.914
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +8000/40000 lr 0.001 loss 0.0017 A 29.724 rms_f/σ 0.908
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +9000/40000 lr 0.001 loss 0.0022 A 29.679 rms_f/σ 0.884
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +10000/40000 lr 0.001 loss 0.0021 A 29.624 rms_f/σ 0.892
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +11000/40000 lr 0.001 loss 0.0022 A 29.635 rms_f/σ 0.889
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +12000/40000 lr 0.001 loss 0.0018 A 29.816 rms_f/σ 0.941
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +13000/40000 lr 0.001 loss 0.0019 A 29.765 rms_f/σ 0.905
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +14000/40000 lr 0.001 loss 0.0020 A 29.843 rms_f/σ 0.928
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +15000/40000 lr 0.001 loss 0.0011 A 29.921 rms_f/σ 0.954
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +16000/40000 lr 0.0001 loss 0.0010 A 30.026 rms_f/σ 0.944
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +17000/40000 lr 0.0001 loss 0.0013 A 30.017 rms_f/σ 0.930
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +18000/40000 lr 0.0001 loss 0.0013 A 30.006 rms_f/σ 0.933
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +19000/40000 lr 0.0001 loss 0.0018 A 30.018 rms_f/σ 0.929
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +20000/40000 lr 0.0001 loss 0.0016 A 30.048 rms_f/σ 0.939
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +21000/40000 lr 0.0001 loss 0.0018 A 30.010 rms_f/σ 0.928
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +22000/40000 lr 0.0001 loss 0.0023 A 30.027 rms_f/σ 0.928
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +23000/40000 lr 0.0001 loss 0.0014 A 29.991 rms_f/σ 0.917
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +24000/40000 lr 0.0001 loss 0.0016 A 30.026 rms_f/σ 0.932
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +25000/40000 lr 0.0001 loss 0.0022 A 29.995 rms_f/σ 0.923
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +26000/40000 lr 0.0001 loss 0.0014 A 30.019 rms_f/σ 0.918
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +27000/40000 lr 0.0001 loss 0.0015 A 30.066 rms_f/σ 0.943
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +28000/40000 lr 0.0001 loss 0.0009 A 30.041 rms_f/σ 0.929
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +29000/40000 lr 0.0001 loss 0.0020 A 30.052 rms_f/σ 0.927
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +30000/40000 lr 0.0001 loss 0.0016 A 30.034 rms_f/σ 0.922
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +31000/40000 lr 0.0001 loss 0.0017 A 30.083 rms_f/σ 0.951
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +32000/40000 lr 0.0001 loss 0.0017 A 30.057 rms_f/σ 0.934
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +33000/40000 lr 0.0001 loss 0.0016 A 30.076 rms_f/σ 0.951
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +34000/40000 lr 0.0001 loss 0.0014 A 30.072 rms_f/σ 0.944
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +35000/40000 lr 0.0001 loss 0.0012 A 30.081 rms_f/σ 0.934
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +36000/40000 lr 0.0001 loss 0.0013 A 30.084 rms_f/σ 0.957
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +37000/40000 lr 0.0001 loss 0.0016 A 30.074 rms_f/σ 0.932
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +38000/40000 lr 0.0001 loss 0.0018 A 30.062 rms_f/σ 0.922
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +39000/40000 lr 0.0001 loss 0.0012 A 30.086 rms_f/σ 0.934
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital +40000/40000 lr 0.0001 loss 0.0014 A 30.092 rms_f/σ 0.946
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+digital_s 4969.1
+MATCH_A 30.092 hit=False wmax 0.9535 gap_vs_KAIR -0.353
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 1/400 loss 0.2267 Cdig 30.003 rms_f/σ 0.916
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 50/400 loss 0.0457 Cdig 22.312 rms_f/σ 0.247
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 100/400 loss 0.0118 Cdig 21.842 rms_f/σ 0.191
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 150/400 loss 0.0120 Cdig 21.532 rms_f/σ 0.154
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 200/400 loss 0.0116 Cdig 21.319 rms_f/σ 0.128
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 250/400 loss 0.0101 Cdig 21.158 rms_f/σ 0.108
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 300/400 loss 0.0103 Cdig 21.013 rms_f/σ 0.089
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 350/400 loss 0.0100 Cdig 20.903 rms_f/σ 0.076
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa 400/400 loss 0.0099 Cdig 20.824 rms_f/σ 0.066
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11
+hwa_s 147.7
+MATCH_Cdig 20.824 drop +9.268 vs_floor +0.652 rms_f/σ 0.066
+KAIR_Cdig 20.345  scratch9_Cdig 26.451

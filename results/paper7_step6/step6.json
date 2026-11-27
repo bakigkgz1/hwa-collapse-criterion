@@ -1,0 +1,53 @@
+{
+  "A": {
+    "dncnn": 30.44498700660202,
+    "cifar": 94.53125
+  },
+  "locked_headline_std": 0.1,
+  "locked_Cdig_ref": {
+    "dncnn": 20.347,
+    "cifar": 92.969
+  },
+  "curve": [
+    {
+      "std": 0.0,
+      "headline": false,
+      "dncnn_Cdig": 29.21317902642764,
+      "dncnn_last_mse": 0.002865794114768505,
+      "cifar_Cdig": 94.140625,
+      "cifar_last_ce": 0.08720402419567108
+    },
+    {
+      "std": 0.02,
+      "headline": false,
+      "dncnn_Cdig": 28.342522447690524,
+      "dncnn_last_mse": 0.0036587270442396402,
+      "cifar_Cdig": 93.75,
+      "cifar_last_ce": 0.13965748250484467
+    },
+    {
+      "std": 0.05,
+      "headline": false,
+      "dncnn_Cdig": 25.758708433665515,
+      "dncnn_last_mse": 0.00673846248537302,
+      "cifar_Cdig": 92.578125,
+      "cifar_last_ce": 0.3259568214416504
+    },
+    {
+      "std": 0.1,
+      "headline": true,
+      "dncnn_Cdig": 20.344887722993512,
+      "dncnn_last_mse": 0.06028852239251137,
+      "cifar_Cdig": 92.96875,
+      "cifar_last_ce": 0.36715584993362427
+    },
+    {
+      "std": 0.2,
+      "headline": false,
+      "dncnn_Cdig": 20.35871440703185,
+      "dncnn_last_mse": 389036.5,
+      "cifar_Cdig": 46.484375,
+      "cifar_last_ce": 1.7718992233276367
+    }
+  ]
+}

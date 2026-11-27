@@ -1,0 +1,102 @@
+{
+  "KAIR-DnCNN-S": {
+    "loss_clean": 0.0009114576322543952,
+    "loss_noisy_mean": 0.27942421002152523,
+    "loss_noisy_std": 0.02979532986651597,
+    "loss_trivial": 0.009611687812379853,
+    "R": 29.071294810639486,
+    "wmax": 1.4472781419754028,
+    "kind": "residual",
+    "depth": 17,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/weights/dncnn_25.pth"
+  },
+  "step7-shallow": {
+    "loss_clean": 0.0012743802120288212,
+    "loss_noisy_mean": 0.006820115203290809,
+    "loss_noisy_std": 0.0014370562207148964,
+    "loss_trivial": 0.009611687812379853,
+    "R": 0.7095647857503758,
+    "wmax": 0.4279351532459259,
+    "kind": "residual",
+    "depth": 5,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step7/shallow_A.pth"
+  },
+  "step7-A": {
+    "loss_clean": 0.0012743802120288212,
+    "loss_noisy_mean": 0.006820115203290809,
+    "loss_noisy_std": 0.0014370562207148964,
+    "loss_trivial": 0.009611687812379853,
+    "R": 0.7095647857503758,
+    "wmax": 0.4279351532459259,
+    "kind": "residual",
+    "depth": 5,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step7/digital_last.pth"
+  },
+  "step8-d9": {
+    "loss_clean": 0.0011943899314954048,
+    "loss_noisy_mean": 0.004555553959590601,
+    "loss_noisy_std": 0.0005589103850396375,
+    "loss_trivial": 0.009611687812379853,
+    "R": 0.47395983395580615,
+    "wmax": 0.40538281202316284,
+    "kind": "residual",
+    "depth": 9,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d9/A.pth"
+  },
+  "step8-d13": {
+    "loss_clean": 0.001198483529690377,
+    "loss_noisy_mean": 0.0052645594157554486,
+    "loss_noisy_std": 0.001171221670572551,
+    "loss_trivial": 0.009611687812379853,
+    "R": 0.5477247616151969,
+    "wmax": 0.3866178095340729,
+    "kind": "residual",
+    "depth": 13,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d13/A.pth"
+  },
+  "step8-d17": {
+    "loss_clean": 0.0012205320677754503,
+    "loss_noisy_mean": 0.004715769315989298,
+    "loss_noisy_std": 0.0002660478935953165,
+    "loss_trivial": 0.009611687812379853,
+    "R": 0.4906286396355266,
+    "wmax": 0.4221952557563782,
+    "kind": "residual",
+    "depth": 17,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17/A.pth"
+  },
+  "step9-A": {
+    "loss_clean": 0.0010451132095315391,
+    "loss_noisy_mean": 0.013979822351240817,
+    "loss_noisy_std": 0.0074107131931700244,
+    "loss_trivial": 0.009611687812379853,
+    "R": 1.4544607174230948,
+    "wmax": 0.49718624353408813,
+    "kind": "residual",
+    "depth": 17,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step9/A.pth"
+  },
+  "step11-A": {
+    "loss_clean": 0.000994416477624327,
+    "loss_noisy_mean": 0.04610077714846458,
+    "loss_noisy_std": 0.014185739768322964,
+    "loss_trivial": 0.009611687812379853,
+    "R": 4.796324854526255,
+    "wmax": 0.9535104036331177,
+    "kind": "residual",
+    "depth": 17,
+    "path": "/content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step11/A.pth"
+  },
+  "ResNet18-CIFAR10": {
+    "kind": "classify",
+    "loss_clean": 0.18500627708435058,
+    "acc_clean": 94.7,
+    "loss_noisy_mean": 1.1541353403727213,
+    "loss_noisy_std": 0.15006038353042997,
+    "acc_noisy_mean": 67.7,
+    "loss_trivial": 2.302585092994046,
+    "R": 0.5012346096934042,
+    "wmax": 0.5267989635467529,
+    "n": 1000
+  }
+}

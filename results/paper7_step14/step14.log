@@ -1,0 +1,140 @@
+KAIR_A /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/dncnn_25.pth
+KAIR_Cdig /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12/KAIR_hwa_last.pth
+CIFAR_A /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/resnet18_cifar10_seed5678.pth
+CIFAR_Cdig /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13/Cdig.pth
+DNCNN_B seed 0 20.940
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+DNCNN_B seed 1 20.951
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+DNCNN_B seed 2 20.886
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+DNCNN_C seed 0 19.032
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+DNCNN_C seed 1 19.091
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+DNCNN_C seed 2 19.131
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_B seed 0 n256 77.734
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_B seed 0 n10000 80.530
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_B seed 1 n256 77.734
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_B seed 1 n10000 79.990
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_B seed 2 n256 83.203
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_B seed 2 n10000 80.800
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_C seed 0 n256 88.672
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_C seed 0 n10000 86.220
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_C seed 1 n256 87.500
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_C seed 1 n10000 86.250
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_C seed 2 n256 85.938
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+CIFAR_C seed 2 n10000 86.330
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+KAIR_A /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/dncnn_25.pth
+KAIR_Cdig /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12/KAIR_hwa_last.pth
+CIFAR_A /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/resnet18_cifar10_seed5678.pth
+CIFAR_Cdig /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13/Cdig.pth
+SKIP dncnn_B_0 20.940
+SKIP dncnn_B_1 20.951
+SKIP dncnn_B_2 20.886
+SKIP dncnn_C_0 19.032
+SKIP dncnn_C_1 19.091
+SKIP dncnn_C_2 19.131
+SKIP cifar_B_0_10000 80.530
+SKIP cifar_B_1_10000 79.990
+SKIP cifar_B_2_10000 80.800
+SKIP cifar_C_0_10000 86.220
+SKIP cifar_C_1_10000 86.250
+SKIP cifar_C_2_10000 86.330
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step14
+PROGRAM_DRAW_TABLE
+arm                    vals                             mean     std  locked
+dncnn_B                20.940 20.951 20.886           20.925   0.035  21.175
+dncnn_C                19.032 19.091 19.131           19.085   0.050  19.063
+cifar_B n256           77.734 77.734 83.203           79.557   3.157  77.344
+cifar_C n256           88.672 87.500 85.938           87.370   1.372  88.281
+cifar_B n10000         80.530 79.990 80.800           80.440   0.412  80.300
+cifar_C n10000         86.220 86.250 86.330           86.267   0.057  86.780
+CIFAR_C_minus_B_mean_n10000 +5.827  locked +6.480
+STEP14_JSON {
+  "dncnn_B": {
+    "vals": [
+      20.939622194596957,
+      20.95056027996448,
+      20.885665232451533
+    ],
+    "mean": 20.925282569004324,
+    "std": 0.03474277542928356
+  },
+  "dncnn_C": {
+    "vals": [
+      19.031526492507258,
+      19.090508284994176,
+      19.131487356112185
+    ],
+    "mean": 19.084507377871205,
+    "std": 0.05024989281465787
+  },
+  "cifar_B_256": {
+    "vals": [
+      77.734375,
+      77.734375,
+      83.203125
+    ],
+    "mean": 79.55729166666667,
+    "std": 3.1573842846307656
+  },
+  "cifar_C_256": {
+    "vals": [
+      88.671875,
+      87.5,
+      85.9375
+    ],
+    "mean": 87.36979166666667,
+    "std": 1.3718299157360339
+  },
+  "cifar_B_10000": {
+    "vals": [
+      80.53,
+      79.99,
+      80.8
+    ],
+    "mean": 80.44,
+    "std": 0.4124318125460273
+  },
+  "cifar_C_10000": {
+    "vals": [
+      86.22,
+      86.25,
+      86.33
+    ],
+    "mean": 86.26666666666667,
+    "std": 0.056862407030772784
+  }
+}
+STEP14_DONE
+Headline numbers stay the locked single draws until this table is pasted.
+KAIR_A /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/dncnn_25.pth
+KAIR_Cdig /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step12/KAIR_hwa_last.pth
+CIFAR_A /content/drive/MyDrive/Paper5_DNN_Neurosim/weights/resnet18_cifar10_seed5678.pth
+CIFAR_Cdig /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step13/Cdig.pth
+SKIP dncnn_B_0 20.940
+SKIP dncnn_B_1 20.951
+SKIP dncnn_B_2 20.886
+SKIP dncnn_C_0 19.032
+SKIP dncnn_C_1 19.091
+SKIP dncnn_C_2 19.131
+SKIP cifar_B_0_10000 80.530
+SKIP cifar_B_1_10000 79.990
+SKIP cifar_B_2_10000 80.800
+SKIP cifar_C_0_10000 86.220
+SKIP cifar_C_1_10000 86.250
+SKIP cifar_C_2_10000 86.330

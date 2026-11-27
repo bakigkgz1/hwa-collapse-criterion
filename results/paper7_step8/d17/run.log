@@ -1,0 +1,31 @@
+---- depth=17 params=555137 phase=start ----
+d17 digital 1/4000 loss 0.0104
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 digital 1000/4000 loss 0.0019
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 digital 2000/4000 loss 0.0014
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 digital 3000/4000 loss 0.0017
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 digital 4000/4000 loss 0.0013
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 digital_s 162.4
+d17 A 29.255 vs_noisy 21.313
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 hwa 1/400 loss 0.0071
+d17 HWA_SNAP 1 Cdig 27.675
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 hwa 100/400 loss 0.0035
+d17 HWA_SNAP 100 Cdig 27.657
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 hwa 200/400 loss 0.0036
+d17 HWA_SNAP 200 Cdig 27.735
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 hwa 300/400 loss 0.0032
+d17 HWA_SNAP 300 Cdig 27.830
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 hwa 400/400 loss 0.0034
+d17 HWA_SNAP 400 Cdig 27.996
+SYNC /content/drive/MyDrive/Paper5_DNN_Neurosim/results/paper7_step8/d17
+d17 hwa_s 140.9
+d17 Cdig 27.996 drop +1.258 vs_floor +7.824
