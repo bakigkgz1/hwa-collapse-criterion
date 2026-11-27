@@ -87,7 +87,7 @@ for R, y, task, lab, nm, se, *_ in pts:
 h = [Line2D([], [], marker='o', ls='', color=C['blue'], label='residual denoiser, Gaussian'), Line2D([], [], marker='s', ls='', color=C['orange'], label='ResNet-18 classifier, Gaussian'), Line2D([], [], marker='D', ls='', color=C['red'], label='VGG-8 classifier (no BN), Gaussian'),
      Line2D([], [], marker='^', ls='', color=C['purple'], label='direct-image denoiser (R saturates, see 5.5)'), Line2D([], [], marker='o', ls='', color=C['green'], label='PCM programming noise')]
 ax.legend(handles=h, loc='center right', bbox_to_anchor=(1.0, 0.42), fontsize=6.3, handletextpad=0.2)
-fig.tight_layout(); fig.savefig(OUT + '/Fig2_R_predicts.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(OUT + '/Fig3_R_predicts.png'); plt.close(fig)
 
 # ---------------- Fig 2: R(sigma_w) curves ----------------
 fig, ax = plt.subplots(figsize=(W1, 4.0))
@@ -115,7 +115,7 @@ ax.set_xticks([0.01, 0.02, 0.05, 0.1, 0.2]); ax.set_xticklabels(['0.01', '0.02',
 
 hh, ll = ax.get_legend_handles_labels(); order = [5, 0, 1, 6, 10, 2, 8, 9, 3, 4, 7]
 ax.legend([hh[i] for i in order], [ll[i] for i in order], fontsize=6, ncol=2, loc='upper center', bbox_to_anchor=(0.5, -0.24), handlelength=2.4, columnspacing=1.0)
-fig.tight_layout(); fig.savefig(OUT + '/Fig3_R_vs_sigma.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(OUT + '/Fig5_R_vs_sigma.png'); plt.close(fig)
 
 # ---------------- Fig 4: dwell time at the identity, three checkpoints ----------------
 FLOOR = {15: 24.609, 25: 20.172, 50: 14.151}; CEIL = {15: 32.824, 25: 30.40, 50: 27.173}
@@ -139,7 +139,7 @@ per = {}
 for sg, d, R, st, fr in series:
     k = per.setdefault(sg, 0); axs[0].plot(st, fr, color=ckcol[sg], ls=lss[k], lw=1.2, label=f'DnCNN-{sg}, R = {R:.2f}' if R < 1 else f'DnCNN-{sg}, R = {R:.1f}'); per[sg] = k + 1
 axs[0].set_xscale('log'); axs[0].set_xlim(1, 2200); axs[0].set_ylim(-0.03, 1.03); axs[0].set_xlabel('HWA step')
-axs[0].set_ylabel('fraction of headroom kept\n(1 minus the loss of Fig. 1)')
+axs[0].set_ylabel('fraction of headroom kept\n(1 minus the loss of Fig. 3)')
 axs[0].axhline(0, color=C['grey'], lw=0.6, ls='--'); axs[0].text(1.2, 0.02, 'identity floor', fontsize=6.5, color=C['grey'])
 axs[0].legend(fontsize=6.2, ncol=3, loc='upper center', bbox_to_anchor=(0.5, -0.22), handlelength=2.2, columnspacing=0.9)
 axs[0].set_title('(a) read-back along 2000 steps', loc='left', fontsize=8)
@@ -159,31 +159,35 @@ axs[1].axhline(2000, color=C['grey'], lw=0.6, ls=':'); axs[1].text(8, 2150, 'run
 axs[1].axhline(400, color=C['grey'], lw=0.6, ls='--'); axs[1].text(8, 430, '400-step budget', fontsize=6.5, color=C['grey'])
 h = [Line2D([], [], marker='o', ls='', color=ckcol[15], label='DnCNN-15'), Line2D([], [], marker='s', ls='', color=ckcol[25], label='KAIR DnCNN-25'), Line2D([], [], marker='o', ls='', color=ckcol[50], label='DnCNN-50')]
 axs[1].legend(handles=h, fontsize=6.3, loc='lower right'); axs[1].set_title('(b) escape step against R', loc='left', fontsize=8)
-fig.tight_layout(); fig.savefig(OUT + '/Fig5_transient_absorbing.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(OUT + '/Fig7_transient_absorbing.png'); plt.close(fig)
 
 # ---------------- Fig 4: sigma_safe validation ----------------
 fig, axs = plt.subplots(1, 2, figsize=(W2, 2.6), gridspec_kw=dict(width_ratios=[3, 1.6]))
-dn = [('KAIR-25', 30.402, 20.345, c22['KAIR_s0.04']['C_dig'], 20.17, '0.04 (R=0.7)'),
-      ('scratch-tight', 30.024, 20.824, c22['tight_s0.07']['C_dig'], 20.17, '0.07 (R=0.74)'),
-      ('DnCNN-15', s23a['DnCNN-15']['A'], s23a['DnCNN-15']['HWA']['0.100']['C_dig'], s23a['DnCNN-15']['HWA']['0.028']['C_dig'], s23a['DnCNN-15']['floor'], '0.028 (R=2.8)'),
-      ('DnCNN-50', s23a['DnCNN-50']['A'], s23a['DnCNN-50']['HWA']['0.100']['C_dig'], s23a['DnCNN-50']['HWA']['0.044']['C_dig'], s23a['DnCNN-50']['floor'], '0.044 (R=1.1)')]
+S3 = {'KAIR-25': [c22['KAIR_s0.04']['C_dig'], 26.69, 26.53], 'DnCNN-15': [s23a['DnCNN-15']['HWA']['0.028']['C_dig'], 28.65, 30.06], 'DnCNN-50': [s23a['DnCNN-50']['HWA']['0.044']['C_dig'], 19.86, 19.64],
+      'ResNet-10': [c22['ResNet_s0.135']['C_dig'], 87.77, 89.29], 'ResNet-100': [s23b['HWA']['0.130']['C_dig'], 47.43, 48.66]}   # seed 0 + step31 seeds 1, 2
+dn = [('KAIR-25', 30.402, 20.345, S3['KAIR-25'], 20.17, '0.04 (R=0.7)'),
+      ('scratch-tight', 30.024, 20.824, [c22['tight_s0.07']['C_dig']], 20.17, '0.07 (R=0.74)'),
+      ('DnCNN-15', s23a['DnCNN-15']['A'], s23a['DnCNN-15']['HWA']['0.100']['C_dig'], S3['DnCNN-15'], s23a['DnCNN-15']['floor'], '0.028 (R=2.8)'),
+      ('DnCNN-50', s23a['DnCNN-50']['A'], s23a['DnCNN-50']['HWA']['0.100']['C_dig'], S3['DnCNN-50'], s23a['DnCNN-50']['floor'], '0.044 (R=1.1)')]
 x = np.arange(len(dn)); w = 0.26
 ax = axs[0]
 ax.bar(x - w, [d[1] for d in dn], w, color=C['grey'], label='digital ceiling A')
 ax.bar(x, [d[2] for d in dn], w, color=C['red'], label='HWA at $σ_w$ = 0.10 (toolkit example)')
-ax.bar(x + w, [d[3] for d in dn], w, color=C['green'], label='HWA at the run dose nearest $σ_{safe}$')
+mn = [float(np.mean(d[3])) for d in dn]
+ax.bar(x + w, mn, w, color=C['green'], yerr=[[mn[i] - min(d[3]) for i, d in enumerate(dn)], [max(d[3]) - mn[i] for i, d in enumerate(dn)]], capsize=2, error_kw={'lw': 0.7}, label='HWA at the run dose nearest $σ_{safe}$')
 for i, d in enumerate(dn):
-    ax.hlines(d[4], i - 1.5 * w, i + 1.5 * w, color=C['black'], lw=0.9, ls='--'); ax.text(i + w, d[3] + 0.4, f'{d[5]}', ha='center', fontsize=5.8)
+    ax.hlines(d[4], i - 1.5 * w, i + 1.5 * w, color=C['black'], lw=0.9, ls='--'); ax.text(i + w, max(d[3]) + 0.4, f'{d[5]}', ha='center', fontsize=5.8)
 ax.set_xticks(x); ax.set_xticklabels([d[0] for d in dn]); ax.set_ylabel('$C_{dig}$ PSNR (dB)'); ax.set_ylim(12, 38)
 ax.plot([], [], color=C['black'], ls='--', lw=0.9, label='identity floor'); ax.legend(fontsize=6.3, loc='upper right', ncol=2)
 ax.set_title('(a) residual denoisers', loc='left')
 ax = axs[1]
-cl = [('ResNet-18\nCIFAR-10', 95.05, 89.90, c22['ResNet_s0.135']['C_dig'], '0.135'), ('ResNet-18\nCIFAR-100', 78.04, 59.28, s23b['HWA']['0.130']['C_dig'], '0.130')]
+cl = [('ResNet-18\nCIFAR-10', 95.05, 89.90, S3['ResNet-10'], '0.135'), ('ResNet-18\nCIFAR-100', 78.04, 59.28, S3['ResNet-100'], '0.130')]
 x = np.arange(2)
-ax.bar(x - w, [c[1] for c in cl], w, color=C['grey']); ax.bar(x, [c[2] for c in cl], w, color=C['red']); ax.bar(x + w, [c[3] for c in cl], w, color=C['green'])
-for i, c in enumerate(cl): ax.text(i + w, c[3] + 1.2, f'{c[4]} (R=1.0)', ha='center', fontsize=5.8)
+mc = [float(np.mean(c[3])) for c in cl]
+ax.bar(x - w, [c[1] for c in cl], w, color=C['grey']); ax.bar(x, [c[2] for c in cl], w, color=C['red']); ax.bar(x + w, mc, w, color=C['green'], yerr=[[mc[i] - min(c[3]) for i, c in enumerate(cl)], [max(c[3]) - mc[i] for i, c in enumerate(cl)]], capsize=2, error_kw={'lw': 0.7})
+for i, c in enumerate(cl): ax.text(i + w, max(c[3]) + 1.2, f'{c[4]} (R=1.0)', ha='center', fontsize=5.8)
 ax.set_xticks(x); ax.set_xticklabels([c[0] for c in cl]); ax.set_ylabel('$C_{dig}$ top-1 (%)'); ax.set_ylim(0, 105); ax.set_title('(b) classifiers', loc='left')
-fig.tight_layout(); fig.savefig(OUT + '/Fig4_sigma_safe.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(OUT + '/Fig6_sigma_safe.png'); plt.close(fig)
 
 # ---------------- Fig 5: gain decomposition + recipe controls ----------------
 s27 = j('paper7_step27/step27c_summary.json')
@@ -220,6 +224,69 @@ for ds, A in [('cifar10', 95.05), ('cifar100', 78.04)]:
 ax.set_xticks(ticks); ax.set_xticklabels(labels, rotation=35, ha='right', fontsize=6.3); ax.set_ylabel('digital read-back $C_{dig}$ (%)'); ax.set_ylim(0, 124)
 ax.legend(handles=[Line2D([], [], marker='s', ls='', color=C['blue'], label='σw = 0'), Line2D([], [], marker='s', ls='', color=C['orange'], label='σw = 0.10')], fontsize=6.5, loc='upper right', bbox_to_anchor=(1.0, 1.02), ncol=1)
 ax.set_title('(b) optimizer cost against noise cost, three recipes', loc='left', fontsize=8)
-fig.tight_layout(); fig.savefig(OUT + '/Fig6_gain_decomposition.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(OUT + '/Fig9_gain_decomposition.png'); plt.close(fig)
 
 print('done', sorted(os.listdir(OUT)))
+
+# ---------------- Fig: threshold sweep ----------------
+from scipy.stats import beta as _beta
+pts_all = json.load(open(OUT + '/fig1_points.json')); labs = json.load(open(OUT + '/objective_collapse_labels.json'))['runs']
+Rp = np.array([p[0] for p in pts_all]); lostp = np.array([p[1] for p in pts_all]); deg = lostp >= 0.5
+Ro = np.array([r['R'] for r in labs]); sus = np.array([r['sustained_at_400'] for r in labs])
+ths = np.logspace(-1, 2, 300)
+def sweep(R, y):
+    se = [((R > t) & y).sum() / y.sum() for t in ths]; sp = [((R <= t) & ~y).sum() / (~y).sum() for t in ths]; return np.array(se), np.array(sp)
+fig, axs = plt.subplots(1, 2, figsize=(W2, 2.5), sharey=True)
+for ax, (R, y, title) in zip(axs, [(Rp, deg, '(a) degradation: at least half the headroom lost (38 runs)'), (Ro, sus, '(b) sustained collapse of the objective (55 runs)')]):
+    se, sp = sweep(R, y)
+    ax.plot(ths, se, color=C['red'], lw=1.4, label='sensitivity of the rule R > t'); ax.plot(ths, sp, color=C['blue'], lw=1.4, label='specificity')
+    ax.axvline(1.0, color=C['grey'], lw=0.6, ls='--'); ax.axvline(4.0, color=C['grey'], lw=0.6, ls=':')
+    ax.set_xscale('log'); ax.set_xlabel('threshold t on R'); ax.set_ylim(0, 1.05); ax.set_title(title, loc='left', fontsize=8)
+    ax.text(1.0, 1.02, 't = 1', fontsize=6.5, color=C['grey'], ha='center'); ax.text(4.0, 1.02, 't = 4', fontsize=6.5, color=C['grey'], ha='center')
+axs[0].set_ylabel('fraction'); axs[0].legend(fontsize=6.8, loc='lower left')
+fig.tight_layout(); fig.savefig(OUT + '/Fig4_threshold_sweep.png'); plt.close(fig)
+
+# ---------------- Fig: logged loss trajectories ----------------
+L25 = (25 / 255) ** 2
+fig, axs = plt.subplots(1, 2, figsize=(W2, 2.6))
+ax = axs[0]
+series = [('0.03', 0.418, c22['KAIR_s0.03']['curve']), ('0.04', 0.701, c22['KAIR_s0.04']['curve']), ('0.05', 1.141, c22['KAIR_s0.05']['curve']),
+          ('0.06', 2.064, d22['KAIR_long_s0.06']['curve']), ('0.07', 4.792, d22['KAIR_long_s0.07']['curve']), ('0.10', 24.585, d22['KAIR_long_s0.10']['curve'])]
+cols = [C['blue'], C['green'], C['orange'], C['purple'], C['red'], C['black']]
+for (d, R, cv), col in zip(series, cols):
+    st = [p['step'] for p in cv if p['step'] <= 400]; lo = [p['loss'] / L25 for p in cv if p['step'] <= 400]
+    ax.plot(st, lo, color=col, lw=1.2, marker='o', ms=2.2, label=f'σw = {d}, R = {R:.2g}')
+ax.axhline(1.0, color=C['grey'], lw=0.8, ls='--'); ax.text(405, 1.0, 'L_triv', fontsize=6.5, color=C['grey'], va='center')
+ax.set_yscale('log'); ax.set_xlabel('HWA step'); ax.set_ylabel('logged training loss / $L_{triv}$'); ax.set_title('(a) KAIR DnCNN-25, six doses', loc='left')
+ax.legend(fontsize=6.3, loc='upper right', ncol=2)
+ax = axs[1]
+vg = {'0.05 (R = 0.76)': [[2.830,2.903,3.395,2.789,1.065,3.409,2.504,1.725],[3.646,2.948,2.979,3.260,2.822,2.477,3.888,3.024]],
+      '0.07 (R = 1.7)': [[4.586,4.560,4.491,4.038,4.819,4.616,4.663,3.768],[5.850,4.716,5.148,4.813,4.372,4.366,4.845,3.795]],
+      '0.10 (R = 6.6)': [[17.431,8.272,6.906,4.978,4.715,4.941,4.704,4.587],[16.995,11.304,5.640,5.130,5.403,4.809,4.604,4.912]],
+      '0.15 (R = 101)': [[271.862,113.872,62.634,21.387,13.336,6.062,18.742,8.934],[200.670,176.342,59.801,38.118,25.905,9.928,5.167,8.849]]}
+steps = list(range(50, 401, 50)); LN100 = math.log(100)
+for (lab, runs), col in zip(vg.items(), [C['blue'], C['orange'], C['red'], C['black']]):
+    for i, v in enumerate(runs): ax.plot(steps, np.array(v) / LN100, color=col, lw=1.1, marker='o', ms=2.2, alpha=0.9, label=f'σw = {lab}' if i == 0 else None)
+ax.axhline(1.0, color=C['grey'], lw=0.8, ls='--'); ax.text(405, 1.0, 'ln K', fontsize=6.5, color=C['grey'], va='center')
+ax.set_yscale('log'); ax.set_xlabel('HWA step'); ax.set_ylabel('logged training loss / ln K'); ax.set_title('(b) VGG-8 CIFAR-100, two seeds per dose', loc='left')
+ax.legend(fontsize=6.3, loc='upper right')
+fig.tight_layout(); fig.savefig(OUT + '/Fig8_loss_trajectories.png'); plt.close(fig)
+print('extra figs ok')
+
+# ---------------- Fig: image panel (step32) ----------------
+try:
+    pz = np.load(D + '/paper7_step32/step32_panel.npz'); st32 = j('paper7_step32/step32_stats.json')
+    keys = [('clean', 'clean'), ('noisy', 'noisy input, σ = 25'), ('digital', 'digital DnCNN-25'), ('toolkit_0.10', 'after HWA at σw = 0.10\n(toolkit example)'), ('safe_0.04', 'after HWA at σw = 0.04\n(σsafe, R = 0.7)'), ('clip2.5_0.10', 'after HWA at σw = 0.10\nwith clipping (α = 2.5)')]
+    fig, axs = plt.subplots(2, 6, figsize=(W2, 2.95), gridspec_kw=dict(height_ratios=[1, 1], hspace=0.02, wspace=0.04))
+    clean = pz['clean']; y0, y1, x0, x1 = 60, 156, 80, 176   # zoomed crop (96 px)
+    for i, (k, lab) in enumerate(keys):
+        im = np.clip(pz[k], 0, 1); axs[0, i].imshow(im, cmap='gray', vmin=0, vmax=1, interpolation='nearest'); axs[1, i].imshow(im[y0:y1, x0:x1], cmap='gray', vmin=0, vmax=1, interpolation='nearest')
+        axs[0, i].add_patch(plt.Rectangle((x0, y0), x1 - x0, y1 - y0, fill=False, ec=C['orange'], lw=0.8))
+        p = st32.get(k, {}).get('psnr_img'); t = lab + (f'\n{p:.2f} dB' if p is not None else '')
+        axs[0, i].set_title(t, fontsize=6.4, pad=2)
+        for ax in axs[:, i]: ax.set_xticks([]); ax.set_yticks([]); [s.set_visible(False) for s in ax.spines.values()]
+    fig.text(0.5, 0.005, f"Set12 image 7, PSNR per image; Set12 means: digital {st32['digital']['psnr_set12']:.2f} dB, toolkit dose {st32['toolkit_0.10']['psnr_set12']:.2f} dB (identity floor {st32['floor_set12']:.2f}), σsafe {st32['safe_0.04']['psnr_set12']:.2f} dB, clipping {st32['clip2.5_0.10']['psnr_set12']:.2f} dB", ha='center', fontsize=6.2, color=C['grey'])
+    fig.subplots_adjust(left=0.01, right=0.99, top=0.84, bottom=0.05)
+    fig.savefig(OUT + '/Fig2_image_panel.png'); plt.close(fig); print('image panel ok')
+except FileNotFoundError as e:
+    print('no step32 data', e)
